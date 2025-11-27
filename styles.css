@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: transparent; /* 背景由背景组件处理 */
+    font-family: 'Arial', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+#card-stack {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 220px;
+    height: 140px;
+    perspective: 1000px;
+    /* 添加容器样式确保卡片正确堆叠 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
